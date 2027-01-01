@@ -1,6 +1,5 @@
 import React from 'react';
 import { Star, Quote } from 'lucide-react';
-import { AppImage } from '@/shared/components/display/AppImage';
 import { testimonialsRepository } from '../repository/testimonials.repository';
 
 export async function Testimonials() {
@@ -14,7 +13,7 @@ export async function Testimonials() {
             What Our Travelers Say
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Real stories from real people who've experienced the magic of travel with us.
+            Real stories from real people who have experienced the magic of travel with us.
           </p>
         </div>
 
@@ -31,20 +30,14 @@ export async function Testimonials() {
                 </div>
                 
                 <p className="text-gray-600 mb-6 leading-relaxed italic">
-                  "{testimonial.text}"
+                  &quot;{testimonial.text}&quot;
                 </p>
               </div>
               
               <div className="flex items-center">
-                <div className="relative h-12 w-12 rounded-full overflow-hidden mr-4">
-                  <AppImage 
-                    src={testimonial.avatar} 
-                    alt={testimonial.name}
-                    fill
-                    className="object-cover"
-                    sizes="48px"
-                  />
-                </div>
+                <span aria-hidden="true" className="mr-4 grid h-12 w-12 shrink-0 place-items-center rounded-full bg-emerald-100 font-semibold text-emerald-900">
+                  {testimonial.name.split(/\s+/).slice(0, 2).map(part => part.charAt(0)).join('')}
+                </span>
                 <div>
                   <div className="font-semibold text-gray-900">{testimonial.name}</div>
                   <div className="text-sm text-gray-500">{testimonial.location}</div>

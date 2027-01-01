@@ -14,6 +14,7 @@ export const destinations: Destination[] = [
     district: 'Idukki',
     state: 'Kerala',
     image: '/images/munnar-tea-hills.jpg',
+    imageAlt: 'Illustration of tea gardens in the Munnar hills',
     heroImage: '/images/munnar-tea-hills.jpg',
     rating: 4.9,
     reviewsCount: 128,
@@ -34,7 +35,7 @@ export const destinations: Destination[] = [
         id: '1',
         name: 'Eravikulam National Park',
         description: 'Home to the endangered Nilgiri Tahr, offering panoramic vistas of rolling tea estates and high-altitude grasslands.',
-        image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_new_myszfp.jpg',
+        image: '/images/eravikulam-nilgiri-tahr.jpg',
         distance: '15 km from Munnar Town',
         duration: '3 - 4 hours'
       },
@@ -42,15 +43,15 @@ export const destinations: Destination[] = [
         id: '2',
         name: 'Mattupetty Dam & Lake',
         description: 'Famous for speed boating and calm waters surrounded by tea gardens and hill ranges, often visited by wild elephants.',
-        image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg',
+        image: '/images/mattupetty-dam-reservoir.jpg',
         distance: '13 km from Munnar Town',
         duration: '2 hours'
       },
       {
         id: '3',
-        name: 'Tea Museum (Kannandeven Hills)',
+        name: 'Tea Museum (Kanan Devan Hills)',
         description: 'Exhibits the heritage and evolution of tea plantations in Munnar from the late 19th century to modern times.',
-        image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754558483/spices_job8vh.jpg',
+        image: '/images/munnar-tea-museum.jpg',
         distance: '2 km from Munnar Town',
         duration: '1.5 hours'
       },
@@ -58,7 +59,7 @@ export const destinations: Destination[] = [
         id: '4',
         name: 'Anamudi Peak',
         description: 'The highest peak in South India, standing tall at 2,695 meters, ideal for nature enthusiasts and scenic photography.',
-        image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556524/vagamon_y8ubni.jpg',
+        image: '/images/anamudi-peak.jpg',
         distance: '18 km from Munnar Town',
         duration: ' Half-day trip'
       }
@@ -66,24 +67,24 @@ export const destinations: Destination[] = [
     gallery: [
       {
         url: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_new_myszfp.jpg',
-        alt: 'Munnar Tea Gardens and Hills',
-        caption: 'Misty tea plantations stretching across the valleys of Munnar'
+        alt: 'Tea gardens in the Munnar hills',
+        caption: 'Tea gardens near Munnar',
       },
       {
-        url: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556524/vagamon_y8ubni.jpg',
-        alt: 'Rolling Green Meadows in Idukki',
-        caption: 'Lush green mountain trails'
+        url: '/images/mattupetty-dam-reservoir.jpg',
+        alt: 'Forested hills around Mattupetty Dam reservoir',
+        caption: 'Mattupetty Dam reservoir',
       },
       {
-        url: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556505/athirapally_falls_ax0zbh.jpg',
-        alt: 'Waterfalls near Munnar region',
-        caption: 'Cascading mountain streams'
+        url: '/images/attukad-waterfalls.jpg',
+        alt: 'Attukad Waterfalls flowing through a wooded valley',
+        caption: 'Attukad Waterfalls',
       },
       {
-        url: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754558483/spices_job8vh.jpg',
-        alt: 'Spice plantations in Idukki',
-        caption: 'Aromatic cardamom and spice gardens'
-      }
+        url: '/images/anamudi-peak.jpg',
+        alt: 'Anamudi Peak viewed from Rajamala',
+        caption: 'Anamudi Peak from Rajamala',
+      },
     ],
     faqs: [
       {
@@ -111,7 +112,6 @@ export const destinations: Destination[] = [
         rating: 5,
         date: '2 weeks ago',
         comment: 'Munnar was an absolute dream. The tea gardens stretching as far as the eye can see left us speechless. Green World Holidays provided seamless cab service!',
-        avatar: 'https://images.pexels.com/photos/1212984/pexels-photo-1212984.jpeg?auto=compress&cs=tinysrgb&w=150'
       },
       {
         id: 'r2',
@@ -120,7 +120,6 @@ export const destinations: Destination[] = [
         rating: 5,
         date: '1 month ago',
         comment: 'The driver provided by Green World Holidays made our mountain drives completely stress-free. Exceptional experience visiting Eravikulam National Park.',
-        avatar: 'https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=150'
       },
       {
         id: 'r3',
@@ -129,7 +128,6 @@ export const destinations: Destination[] = [
         rating: 5,
         date: '2 months ago',
         comment: 'Crisp mountain air, tea museum tour, and stunning viewpoints everywhere you look. Truly God\'s Own Country!',
-        avatar: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150'
       }
     ],
     seo: {
@@ -138,7 +136,7 @@ export const destinations: Destination[] = [
       keywords: ['Munnar hill station', 'Munnar tour packages', 'Tea gardens Kerala', 'Eravikulam National Park']
     },
     additionalInfo: DEFAULT_ADDITIONAL_INFO,
-    recommendedVehicleSlugs: ['toyota-innova-crysta', 'toyota-innova-hycross', 'force-urbania', 'force-traveller', '45-seater-luxury-coach'],
+    recommendedVehicleSlugs: ['toyota-innova-crysta', 'toyota-hycross', 'urbania', 'force-traveller', '45-seater-luxury-coach'],
   },
   {
     id: 2,
@@ -147,11 +145,12 @@ export const destinations: Destination[] = [
     district: 'Alappuzha',
     state: 'Kerala',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg',
+    imageAlt: 'Traditional houseboat on the Alleppey backwaters',
     rating: 4.8,
     description:
       'Cruise through the serene backwaters of Alleppey and experience the charm of traditional houseboats and lush green landscapes.',
     additionalInfo: DEFAULT_ADDITIONAL_INFO,
-    recommendedVehicleSlugs: ['toyota-innova-crysta', 'toyota-innova-hycross', '45-seater-luxury-coach'],
+    recommendedVehicleSlugs: ['toyota-innova-crysta', 'toyota-hycross', '45-seater-luxury-coach'],
   },
   {
     id: 3,
@@ -160,6 +159,7 @@ export const destinations: Destination[] = [
     district: 'Ernakulam',
     state: 'Kerala',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556507/fort_kochi_eclsmg.webp',
+    imageAlt: 'Chinese fishing nets along the Fort Kochi waterfront',
     rating: 4.9,
     description:
       "Discover Fort Kochi's colonial architecture, vibrant streets, artistic vibes, ancient churches, and timeless coastal charm along the Arabian Sea shoreline.",
@@ -171,12 +171,13 @@ export const destinations: Destination[] = [
     name: 'Thekkady-Wildlife',
     district: 'Idukki',
     state: 'Kerala',
-    image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556522/Thekkady-Wildlife_Spice_Plantations_xz4svb.webp',
+    image: '/images/thekkady-periyar-lake.jpg',
+    imageAlt: 'Periyar Lake in Thekkady, surrounded by forest',
     rating: 4.7,
     description:
       'Explore the wild beauty of Thekkady with lush forests, exotic wildlife, elephant safaris, spice plantations, and tranquil boat rides on Periyar Lake',
     additionalInfo: DEFAULT_ADDITIONAL_INFO,
-    recommendedVehicleSlugs: ['toyota-innova-crysta', 'force-urbania', 'force-traveller', '45-seater-luxury-coach'],
+    recommendedVehicleSlugs: ['toyota-innova-crysta', 'urbania', 'force-traveller', '45-seater-luxury-coach'],
   },
   {
     id: 5,
@@ -185,6 +186,7 @@ export const destinations: Destination[] = [
     district: 'Thrissur',
     state: 'Kerala',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556505/athirapally_falls_ax0zbh.jpg',
+    imageAlt: 'Athirappilly Falls cascading over a broad rock ledge',
     rating: 4.9,
     description:
       'Witness the majestic Athirapally Waterfalls cascading through lush forests, surrounded by roaring beauty, misty trails, and the untouched charm of nature.',
@@ -197,6 +199,7 @@ export const destinations: Destination[] = [
     district: 'Thiruvananthapuram',
     state: 'Kerala',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556518/kovalam_zh3vmk.jpg',
+    imageAlt: 'Kovalam Lighthouse above the rocky coastline',
     rating: 4.8,
     description:
       'Relax on the golden sands of Kovalam Beach, enjoy swaying palm-lined shores, thrilling water sports, scenic sunsets, and rejuvenating Ayurvedic retreats',
@@ -209,6 +212,7 @@ export const destinations: Destination[] = [
     district: 'Kanyakumari',
     state: 'Tamil Nadu',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556517/kanyakumari_cpz0dw.jpg',
+    imageAlt: 'Vivekananda Rock Memorial and Thiruvalluvar Statue off Kanyakumari',
     rating: 4.8,
     description:
       'Marvel at the confluence of three seas, iconic Vivekananda Rock, sunrise and sunset views, and the southernmost tip of India.',
@@ -221,6 +225,7 @@ export const destinations: Destination[] = [
     district: 'Madurai',
     state: 'Tamil Nadu',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/madurai_bqreqj.webp',
+    imageAlt: 'Two gopurams of Meenakshi Amman Temple in Madurai',
     rating: 4.7,
     description:
       'Experience the spiritual grandeur of Meenakshi Temple, vibrant markets, and the rich cultural heritage of Tamil Nadu.',
@@ -232,7 +237,8 @@ export const destinations: Destination[] = [
     name: 'Wayanad Tourist Places',
     district: 'Wayanad',
     state: 'Kerala',
-    image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556526/wayanad_emrkgd.jpg',
+    image: '/images/wayanad-banasura-reservoir.jpg',
+    imageAlt: 'Banasura Sagar reservoir in Wayanad',
     rating: 4.9,
     description:
       'Discover misty mountains, lush forests, wildlife sanctuaries, waterfalls, and the cool climate of Wayanad.',
@@ -245,6 +251,7 @@ export const destinations: Destination[] = [
     district: 'Kasaragod',
     state: 'Kerala',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556506/bekal-fort_xcjam3.jpg',
+    imageAlt: 'Bekal Fort walls above the Arabian Sea',
     rating: 4.8,
     description:
       'Step into history at Bekal Fort, Kerala’s largest and best-preserved fort, offering panoramic views of the Arabian Sea and lush surroundings.',
@@ -257,6 +264,7 @@ export const destinations: Destination[] = [
     district: 'Kottayam',
     state: 'Kerala',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556518/kumarakam_wrnzza.webp',
+    imageAlt: 'Coconut palms reflected in the Kumarakom backwaters',
     rating: 4.7,
     description:
       'Unwind in the tranquil backwaters of Kumarakom, famous for its bird sanctuary, houseboat cruises, and lush green landscapes.',
@@ -269,10 +277,11 @@ export const destinations: Destination[] = [
     district: 'Idukki',
     state: 'Kerala',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556524/vagamon_y8ubni.jpg',
+    imageAlt: 'Rolling green meadows in Vagamon',
     rating: 4.9,
     description:
       'Escape to the rolling meadows, pine forests, and misty hills of Vagamon—a serene hill station perfect for nature lovers and adventure seekers.',
     additionalInfo: DEFAULT_ADDITIONAL_INFO,
-    recommendedVehicleSlugs: ['toyota-innova-crysta', 'force-urbania', '45-seater-luxury-coach'],
+    recommendedVehicleSlugs: ['toyota-innova-crysta', 'urbania', '45-seater-luxury-coach'],
   },
 ];

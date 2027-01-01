@@ -16,8 +16,7 @@ export function VehicleHeroSection({ vehicle }: VehicleHeroSectionProps) {
   const [travelDate, setTravelDate] = useState('');
   const [passengers, setPassengers] = useState(vehicle.seatCapacity ? `${vehicle.seatCapacity} Passengers` : '7 Passengers');
 
-  const defaultBackdrop = 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=2000&q=80';
-  const backdropUrl = vehicle.heroBackdrop || defaultBackdrop;
+  const backdropUrl = vehicle.heroBackdrop || '/images/munnar-tea-hills.jpg';
 
   const formatDate = (dateStr: string) => {
     if (!dateStr) return 'Flexible';
@@ -41,7 +40,7 @@ export function VehicleHeroSection({ vehicle }: VehicleHeroSectionProps) {
       <div className="absolute inset-0 z-0">
         <AppImage
           src={backdropUrl}
-          alt={`${vehicle.name} background landscape`}
+          alt=""
           fill
           priority
           className="w-full h-full object-cover object-center brightness-75 scale-105 transition-transform duration-1000"
@@ -115,7 +114,7 @@ export function VehicleHeroSection({ vehicle }: VehicleHeroSectionProps) {
               <div className="absolute inset-0 bg-gradient-to-t from-emerald-950/80 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4 right-4 flex justify-between items-end">
                 <span className="text-xs font-semibold tracking-wider text-emerald-200 uppercase bg-black/50 backdrop-blur-md px-3 py-1 rounded-full">
-                  Sanitized & Fleet Verified
+                  Vehicle shown for reference
                 </span>
               </div>
             </div>

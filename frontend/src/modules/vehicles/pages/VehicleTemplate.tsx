@@ -76,11 +76,9 @@ export default function VehicleTemplate({
         <VehicleQuickHighlights vehicle={vehicle} />
 
         {/* 3. Editorial Photo Gallery & Lightbox */}
-        <VehicleEditorialGallery
-          gallery={vehicle.gallery}
-          vehicleName={vehicle.name}
-          defaultImage={vehicle.image}
-        />
+        {vehicle.gallery?.length ? (
+          <VehicleEditorialGallery gallery={vehicle.gallery} vehicleName={vehicle.name} />
+        ) : null}
 
         {/* 4. Editorial Vehicle Overview & Technical Specification Cards */}
         <VehicleInfoSection vehicle={vehicle} />

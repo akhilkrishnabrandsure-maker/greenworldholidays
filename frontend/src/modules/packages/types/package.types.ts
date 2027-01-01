@@ -47,6 +47,7 @@ export interface TourPackage {
   category: string;
   duration: string;
   heroImage: string;
+  heroImageAlt?: string;
   gallery?: GalleryImage[];
   shortDescription: string;
   overview?: string;

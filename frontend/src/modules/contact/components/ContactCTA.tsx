@@ -18,7 +18,6 @@ export function ContactCTA() {
         <div className="relative bg-gradient-to-br from-emerald-800 via-emerald-900 to-emerald-950 rounded-[2.5rem] p-12 lg:p-20 text-center overflow-hidden shadow-2xl">
           
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(255,255,255,0.1),transparent_40%)]" />
-          <div className="absolute inset-0 bg-[url('https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/pattern_b63nka.png')] opacity-5 mix-blend-overlay" />
           
           <div className="relative z-10 max-w-3xl mx-auto">
             <h2 className="font-playfair text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight tracking-tight">

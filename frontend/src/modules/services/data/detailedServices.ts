@@ -7,6 +7,7 @@ export const detailedServices: Service[] = [
     name: 'Kochi Airport Taxi & Transfers',
     category: 'Transportation',
     heroImage: '/images/kochi-airport-transfer.jpg',
+    heroImageAlt: 'Illustration of a car at a Kerala airport curb',
     shortDescription: 'Book a Kochi airport taxi for a hotel transfer, a ride to Munnar or a drop-off at Cochin International Airport. Choose a car based on passengers and luggage.',
     overview: 'Our Airport Pickup and Drop service is designed to give you a seamless transition between the airport and your destination in Kerala. Whether you are arriving at Cochin International Airport, Trivandrum International Airport, or Calicut International Airport, our professional chauffeurs will be there to greet you, assist with your luggage, and drive you comfortably to your hotel or home.',
     highlights: [
@@ -49,7 +50,8 @@ export const detailedServices: Service[] = [
     slug: 'corporate-transportation',
     name: 'Corporate Transportation',
     category: 'Corporate',
-    heroImage: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/images/kerala-corporate-transport.jpg',
+    heroImageAlt: 'Illustration of a driver welcoming business travelers at a Kochi hotel entrance',
     shortDescription: 'Premium transportation solutions for businesses, delegates, and corporate events in Kerala.',
     overview: 'Green World Holidays provides top-tier corporate transportation services tailored to the needs of businesses. From executive airport transfers to managing logistics for large corporate events and delegate transport, we offer a fleet of luxury and premium vehicles driven by courteous and highly trained chauffeurs.',
     highlights: [
@@ -76,7 +78,8 @@ export const detailedServices: Service[] = [
     slug: 'wedding-transportation',
     name: 'Wedding Transportation',
     category: 'Events',
-    heroImage: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2069&auto=format&fit=crop',
+    heroImage: '/images/kerala-wedding-transport.jpg',
+    heroImageAlt: 'Illustration of a passenger van picking up guests at a Kerala wedding venue',
     shortDescription: 'Elegant and luxurious wedding cars and guest transportation services for your special day.',
     overview: 'Make a grand entrance on your wedding day with our exclusive wedding transportation services. We offer beautifully decorated luxury cars for the bride and groom, as well as spacious MPVs and buses to comfortably transport your guests between venues. We handle the logistics so you can focus on celebrating.',
     highlights: [

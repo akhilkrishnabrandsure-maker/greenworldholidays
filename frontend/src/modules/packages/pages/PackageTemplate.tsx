@@ -70,7 +70,7 @@ export async function PackageTemplate({ slug }: PackageTemplateProps) {
     <article className="min-h-screen bg-gray-50 pb-20">
       <JsonLd data={[packageSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]} />
 
-      <PackageHero title={tourPackage.name} image={tourPackage.heroImage} />
+      <PackageHero title={tourPackage.name} image={tourPackage.heroImage} imageAlt={tourPackage.heroImageAlt} />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
         <Breadcrumb

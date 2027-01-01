@@ -37,6 +37,7 @@ export interface Service {
   category: string;
 
   heroImage: string;
+  heroImageAlt?: string;
   gallery?: GalleryImage[];
 
   shortDescription: string;

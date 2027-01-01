@@ -2,25 +2,25 @@ import React from 'react';
 import { AppImage } from '@/shared/components/display/AppImage';
 
 const GALLERY_IMAGES = [
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556525/vallam_kali_vynfft.webp',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556517/kathakali_1_mr545z.jpg',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556520/onam_wjdjpb.jpg',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/mohiniattam_zbrxut.jpg',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_new_myszfp.jpg',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556524/vagamon_y8ubni.jpg',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754558483/spices_job8vh.jpg',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556514/elephant_y9fwnq.jpg',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556523/thrissur_pooram_asukdb.webp',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556518/kumarakam_wrnzza.webp',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556523/temples_in_kl_dfxgsp.webp',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556521/pulikali_fjtbix.jpg',
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556525/vallam_kali_vynfft.webp', alt: 'Traditional snake boats racing on a Kerala river' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556517/kathakali_1_mr545z.jpg', alt: 'Kathakali performers in traditional costume' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556520/onam_wjdjpb.jpg', alt: 'Floral pookalam for Onam' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/mohiniattam_zbrxut.jpg', alt: 'Mohiniyattam dancer in a cream and gold costume' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_new_myszfp.jpg', alt: 'Tea gardens in the Munnar hills' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556524/vagamon_y8ubni.jpg', alt: 'Green meadows in Vagamon' },
+  { src: '/images/mattupetty-dam-reservoir.jpg', alt: 'Mattupetty Dam reservoir in Munnar' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556514/elephant_y9fwnq.jpg', alt: 'An elephant splashing in water' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556523/thrissur_pooram_asukdb.webp', alt: 'Thrissur Pooram festivities outside Vadakkunnathan Temple' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556518/kumarakam_wrnzza.webp', alt: 'Coconut palms reflected in the Kumarakom backwaters' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556523/temples_in_kl_dfxgsp.webp', alt: 'Sree Padmanabhaswamy Temple in Thiruvananthapuram' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556521/pulikali_fjtbix.jpg', alt: 'Pulikali performer in tiger makeup' },
 ];
 
 const HERO_IMAGES = [
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556525/vallam_kali_vynfft.webp',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556518/kumarakam_wrnzza.webp',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556517/kathakali_1_mr545z.jpg',
-  'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556520/onam_wjdjpb.jpg',
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556525/vallam_kali_vynfft.webp', alt: 'Traditional snake boats racing on a Kerala river' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556518/kumarakam_wrnzza.webp', alt: 'Coconut palms reflected in the Kumarakom backwaters' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556517/kathakali_1_mr545z.jpg', alt: 'Kathakali performers in traditional costume' },
+  { src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556520/onam_wjdjpb.jpg', alt: 'Floral pookalam for Onam' },
 ];
 
 export function WhyKerala() {
@@ -29,11 +29,11 @@ export function WhyKerala() {
       {/* Hero Collage */}
       <div className="relative w-full h-[45vh] md:h-[60vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 flex w-full h-full">
-          {HERO_IMAGES.map((img, idx) => (
-            <div key={img} className="relative w-1/4 h-full overflow-hidden">
+          {HERO_IMAGES.map((img) => (
+            <div key={img.src} className="relative w-1/4 h-full overflow-hidden">
               <AppImage
-                src={img}
-                alt={`Kerala Hero ${idx + 1}`}
+                src={img.src}
+                alt={img.alt}
                 fill
                 className="w-full h-full object-cover object-center transition-transform duration-300 hover:scale-105"
                 sizes="25vw"
@@ -72,14 +72,14 @@ export function WhyKerala() {
           Kerala in Pictures
         </h3>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-          {GALLERY_IMAGES.map((img, idx) => (
+          {GALLERY_IMAGES.map((img) => (
             <div
-              key={img}
+              key={img.src}
               className="relative group rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 h-40 md:h-56"
             >
               <AppImage
-                src={img}
-                alt={`Kerala Gallery ${idx + 1}`}
+                src={img.src}
+                alt={img.alt}
                 fill
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
                 sizes="(max-width: 768px) 50vw, 25vw"

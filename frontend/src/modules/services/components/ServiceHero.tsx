@@ -4,14 +4,15 @@ import { AppImage } from '@/shared/components/display/AppImage';
 interface ServiceHeroProps {
   title: string;
   image: string;
+  imageAlt?: string;
 }
 
-export function ServiceHero({ title, image }: ServiceHeroProps) {
+export function ServiceHero({ title, image, imageAlt }: ServiceHeroProps) {
   return (
     <div className="relative h-[60vh] min-h-[400px] w-full mt-16 md:mt-20">
       <AppImage
         src={image}
-        alt={title}
+        alt={imageAlt || title}
         fill
         priority
         className="object-cover"

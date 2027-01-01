@@ -7,6 +7,7 @@ interface DestinationHeroProps {
   title: string;
   subtitle?: string;
   backgroundImage: string;
+  imageAlt?: string;
   badgeText?: string;
   rating?: number;
   ratingCount?: number;
@@ -18,6 +19,7 @@ export function DestinationHero({
   title,
   subtitle,
   backgroundImage,
+  imageAlt,
   badgeText,
   rating,
   ratingCount,
@@ -38,7 +40,7 @@ export function DestinationHero({
       <div className="absolute inset-0 z-0">
         <AppImage
           src={backgroundImage}
-          alt={`Explore ${title}`}
+          alt={imageAlt || title}
           fill
           priority
           className="object-cover"

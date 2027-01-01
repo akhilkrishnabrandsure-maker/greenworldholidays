@@ -30,7 +30,7 @@ export default async function ServicesPage() {
           <li key={service.slug} className="overflow-hidden rounded-2xl border border-gray-200 bg-white">
             <Link href={ROUTES.serviceDetail(service.slug)} className="block h-full hover:bg-emerald-50">
               <div className="relative aspect-video">
-                <AppImage src={service.heroImage} alt="" fill className="object-cover" sizes="(max-width: 768px) 100vw, 33vw" />
+                <AppImage src={service.heroImage} alt={service.heroImageAlt || ""} fill className="object-cover" sizes="(max-width: 768px) 100vw, 33vw" />
               </div>
               <div className="p-6">
                 <h2 className="text-xl font-bold text-gray-900">{service.name}</h2>

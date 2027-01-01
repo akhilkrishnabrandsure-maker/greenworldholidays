@@ -8,6 +8,7 @@ export const mockPackages: TourPackage[] = [
     category: 'Kerala Tour Packages',
     duration: '6 Days / 5 Nights',
     heroImage: '/images/kerala-backwaters.jpg',
+    heroImageAlt: 'Illustration of a traditional houseboat on the Alleppey backwaters',
     shortDescription: 'Plan a six-day Kerala family tour through Munnar, Thekkady, the Alleppey backwaters and Marari Beach, with private transport and a houseboat cruise.',
     overview: 'Create beautiful memories on this 6-day Kerala tour. This itinerary is carefully crafted to offer a relaxed pace suitable for all age groups. From the cool climate of Munnar to the elephant rides in Thekkady, the houseboat cruise in Alleppey, and relaxing at Marari beach.',
     highlights: [
@@ -29,7 +30,8 @@ export const mockPackages: TourPackage[] = [
     name: 'Customized Tour Packages',
     category: 'Customized Tour Packages',
     duration: 'Flexible',
-    heroImage: 'https://images.unsplash.com/photo-1518182170546-076616fdacaf?auto=format&fit=crop&w=1920&q=80',
+    heroImage: '/images/munnar-tea-hills.jpg',
+    heroImageAlt: 'Illustration of tea gardens in the Munnar hills',
     shortDescription: 'Tailor-made itineraries designed exclusively for your preferences, time, and budget.',
     overview: 'We understand that every traveler is unique. Our customized tour packages allow you to choose your destinations, stay options, and activities, ensuring a fully personalized Kerala experience.',
     highlights: [
@@ -51,7 +53,8 @@ export const mockPackages: TourPackage[] = [
     name: 'Group Tour Packages',
     category: 'Group Tour Packages',
     duration: '5 Days / 4 Nights',
-    heroImage: 'https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1920&q=80',
+    heroImage: '/images/kerala-group-tour.jpg',
+    heroImageAlt: 'Illustration of a tour group walking beside Kerala tea gardens',
     shortDescription: 'Specially curated group packages ideal for corporate outings, large families, and student trips.',
     overview: 'Traveling in a group is always fun! We offer comprehensive group tour packages that include large premium coaches, group accommodations, and specialized team activities across Kerala\'s best destinations.',
     highlights: [
@@ -74,6 +77,7 @@ export const mockPackages: TourPackage[] = [
     category: 'Honeymoon Packages',
     duration: '5 Days / 4 Nights',
     heroImage: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1920&q=80',
+    heroImageAlt: 'A houseboat on a palm-lined Kerala backwater canal',
     shortDescription: 'Experience the most romantic getaway with our premium Kerala Honeymoon Package covering Munnar, Thekkady, and Alleppey.',
     overview: 'Designed exclusively for couples, this honeymoon package offers a perfect blend of romance, adventure, and relaxation. Wander through the misty tea gardens of Munnar, enjoy a thrilling wildlife safari in Thekkady, and end your trip with a romantic overnight stay in a traditional Kerala houseboat on the tranquil backwaters of Alleppey.',
     highlights: [
@@ -144,7 +148,7 @@ export const mockPackages: TourPackage[] = [
       }
     ],
     gallery: [
-      { url: 'https://images.unsplash.com/photo-1593693397690-362cb96667a0?auto=format&fit=crop&w=800&q=80', alt: 'Munnar Tea Gardens' },
+      { url: '/images/munnar-tea-hills.jpg', alt: 'Illustration of tea gardens in Munnar' },
       { url: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80', alt: 'Alleppey Houseboat' }
     ],
     faqs: [

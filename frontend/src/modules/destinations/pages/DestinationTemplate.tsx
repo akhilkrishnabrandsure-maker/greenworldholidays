@@ -76,6 +76,7 @@ export default function DestinationTemplate({
 
         {/* Full-width Premium Hero */}
         <DestinationHero
+          imageAlt={destination.imageAlt}
           title={destination.name}
           subtitle={destination.shortDescription || destination.description}
           backgroundImage={destination.heroImage || destination.image}

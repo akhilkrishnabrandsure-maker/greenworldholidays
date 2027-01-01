@@ -30,7 +30,7 @@ export function VehiclePopularRoutes({ vehicle }: VehiclePopularRoutesProps) {
       name: 'Thekkady Wildlife Reserve',
       distance: '145 km from COK Airport',
       duration: '4.0 hrs drive',
-      image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80',
+      image: '/images/thekkady-periyar-lake.jpg',
       slug: 'thekkady',
     },
   ];

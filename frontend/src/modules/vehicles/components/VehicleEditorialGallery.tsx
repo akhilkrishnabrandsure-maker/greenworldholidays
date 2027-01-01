@@ -4,40 +4,27 @@ import React, { useState } from 'react';
 import { Maximize2, X, ChevronLeft, ChevronRight } from 'lucide-react';
 import { GalleryImage } from '../types/vehicle.types';
 import { AppImage } from '@/shared/components/display/AppImage';
-import { StaticImageData } from 'next/image';
 
 interface VehicleEditorialGalleryProps {
-  gallery?: GalleryImage[];
+  gallery: GalleryImage[];
   vehicleName: string;
-  defaultImage: string | StaticImageData;
 }
 
 export function VehicleEditorialGallery({
-  gallery = [],
+  gallery,
   vehicleName,
-  defaultImage,
 }: VehicleEditorialGalleryProps) {
-  // Combine gallery or generate rich defaults if empty
-  const defaultGallery: GalleryImage[] = [
-    { url: defaultImage, alt: `${vehicleName} Exterior`, caption: 'Exterior Design', category: 'Exterior' },
-    { url: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1200&q=80', alt: `${vehicleName} Interior`, caption: 'Plush Captain Seating', category: 'Interior' },
-    { url: 'https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=80', alt: `${vehicleName} Cockpit`, caption: 'Driver Console & Tech', category: 'Dashboard' },
-    { url: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80', alt: `${vehicleName} Luggage Boot`, caption: 'Luggage Capacity', category: 'Luggage Space' },
-  ];
-
-  const displayGallery = gallery.length > 0 ? gallery : defaultGallery;
-  
-  const categories = ['All', ...Array.from(new Set(displayGallery.map(img => img.category || 'Exterior')))];
+  const categories = ['All', ...Array.from(new Set(gallery.map(img => img.category || 'Exterior')))];
   
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [activeImageIndex, setActiveImageIndex] = useState(0);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
 
   const filteredGallery = selectedCategory === 'All'
-    ? displayGallery
-    : displayGallery.filter(img => (img.category || 'Exterior') === selectedCategory);
+    ? gallery
+    : gallery.filter(img => (img.category || 'Exterior') === selectedCategory);
 
-  const activeImage = filteredGallery[activeImageIndex] || displayGallery[0];
+  const activeImage = filteredGallery[activeImageIndex] || gallery[0];
 
   const handleNext = () => {
     setActiveImageIndex((prev) => (prev + 1) % filteredGallery.length);

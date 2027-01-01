@@ -13,16 +13,8 @@ import ertigaDashboard from '@/assets/Ertiga/ertiga-premium-dashboard.webp';
 import ertigaBoot from '@/assets/Ertiga/ertiga-boot.webp';
 
 // Toyota Rumion
-import rumionExterior from '@/assets/rumion/toyota-rumion-exterior.webp';
-import rumionSeats from '@/assets/rumion/toyota-rumion-rear-seats.webp';
-import rumionDashboard from '@/assets/rumion/toyota-rumion-interior-dashboard.webp';
-import rumionBoot from '@/assets/rumion/toyota-rumion-boot-space.webp';
 
 // Maruti Invicto
-import invictoExterior from '@/assets/invicto/suzuki-invicto-exterior.webp';
-import invictoSeats from '@/assets/invicto/suzuki-invicto-rear-seats.webp';
-import invictoDashboard from '@/assets/invicto/suzuki-invicto-interior-dashboard.webp';
-import invictoBoot from '@/assets/invicto/suzuki-invicto-boot-space.webp';
 
 // Honda City
 import cityExterior from '@/assets/city/honda-city-exterior.webp';
@@ -31,10 +23,6 @@ import cityDashboard from '@/assets/city/honda-city-dashboard.webp';
 import cityBoot from '@/assets/city/honda-city-boot.webp';
 
 // Force Urbania
-import urbaniaExterior from '@/assets/urbania/force-urbania-exterior.webp';
-import urbaniaSeats from '@/assets/urbania/force-urbania-interior-seats.webp';
-import urbaniaDashboard from '@/assets/urbania/force-urbania-interior-dashboard.webp';
-import urbaniaBoot from '@/assets/urbania/force-urbania-boot-space.webp';
 
 export const vehicles: Vehicle[] = [
   {
@@ -44,7 +32,6 @@ export const vehicles: Vehicle[] = [
     category: 'MPV',
     image: ertigaExterior,
     heroImage: ertigaExterior,
-    heroBackdrop: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=2000&q=80',
     seatCapacity: 7,
     luggageCapacity: 4,
     fuelType: 'Petrol / Smart Hybrid',
@@ -79,7 +66,7 @@ export const vehicles: Vehicle[] = [
     destinations: [
       { name: 'Munnar', distance: '125 km', duration: '3.5 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_img_nezzuf.jpg', slug: 'munnar' },
       { name: 'Alleppey', distance: '85 km', duration: '2.2 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg', slug: 'alleppey' },
-      { name: 'Wayanad', distance: '260 km', duration: '7 hrs', image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80', slug: 'wayanad-green-paradise' }
+      { name: 'Wayanad', distance: '260 km', duration: '7 hrs', image: '/images/wayanad-banasura-reservoir.jpg', slug: 'wayanad-green-paradise' }
     ],
     highlights: [
       '7 Passenger Seating',
@@ -132,7 +119,6 @@ export const vehicles: Vehicle[] = [
     category: 'MPV',
     image: innovaCrystaFront,
     heroImage: innovaCrystaFront,
-    heroBackdrop: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=2000&q=80',
     seatCapacity: 7,
     luggageCapacity: 5,
     fuelType: 'Diesel (BS6)',
@@ -167,7 +153,7 @@ export const vehicles: Vehicle[] = [
     destinations: [
       { name: 'Munnar', distance: '125 km', duration: '3.5 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_img_nezzuf.jpg', slug: 'munnar' },
       { name: 'Alleppey', distance: '85 km', duration: '2.2 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg', slug: 'alleppey' },
-      { name: 'Thekkady', distance: '145 km', duration: '4 hrs', image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80', slug: 'thekkady' }
+      { name: 'Thekkady', distance: '145 km', duration: '4 hrs', image: '/images/thekkady-periyar-lake.jpg', slug: 'thekkady' }
     ],
     highlights: [
       '8+1 Seats',
@@ -220,9 +206,8 @@ export const vehicles: Vehicle[] = [
     slug: 'toyota-rumion',
     name: 'Toyota Rumion',
     category: 'MPV',
-    image: rumionExterior,
-    heroImage: rumionExterior,
-    heroBackdrop: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=2000&q=80',
+    image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/123_ulzcnd.jpg',
+    heroImage: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/123_ulzcnd.jpg',
     seatCapacity: 7,
     luggageCapacity: 4,
     fuelType: 'Petrol',
@@ -256,7 +241,7 @@ export const vehicles: Vehicle[] = [
     },
     destinations: [
       { name: 'Munnar', distance: '125 km', duration: '3.5 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_img_nezzuf.jpg', slug: 'munnar' },
-      { name: 'Thekkady', distance: '145 km', duration: '4 hrs', image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80', slug: 'thekkady' },
+      { name: 'Thekkady', distance: '145 km', duration: '4 hrs', image: '/images/thekkady-periyar-lake.jpg', slug: 'thekkady' },
       { name: 'Alleppey', distance: '85 km', duration: '2.2 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg', slug: 'alleppey' }
     ],
     highlights: [
@@ -281,12 +266,6 @@ export const vehicles: Vehicle[] = [
       { name: 'Adjustable Headrests', icon: 'corner-down-right' },
       { name: 'Cabin Lighting', icon: 'sun' }
     ],
-    gallery: [
-      { url: rumionExterior, alt: 'Toyota Rumion Exterior Front & Profile', caption: 'Exterior View', category: 'Exterior' },
-      { url: rumionSeats, alt: 'Toyota Rumion Plush Rear Passenger Seats', caption: 'Plush Rear Seating', category: 'Interior' },
-      { url: rumionDashboard, alt: 'Toyota Rumion Modern Interior Dashboard', caption: 'Modern Driver Dashboard', category: 'Dashboard' },
-      { url: rumionBoot, alt: 'Toyota Rumion Generous Boot Space', caption: 'Generous Luggage Space', category: 'Luggage Space' }
-    ],
     faqs: [
       { question: 'How is the Toyota Rumion different from other MPVs?', answer: 'The Toyota Rumion is backed by Toyota’s legendary durability, refined cabin insulation, and exceptionally comfortable suspension for Kerala tours.' },
       { question: 'Is the Rumion suitable for hill station trips like Munnar and Vagamon?', answer: 'Yes! The 1.5L engine handles winding ghat roads effortlessly with ample pulling power and smooth suspension for passenger comfort.' }
@@ -307,9 +286,8 @@ export const vehicles: Vehicle[] = [
     slug: 'maruti-invicto',
     name: 'Maruti Invicto',
     category: 'MPV',
-    image: invictoExterior,
-    heroImage: invictoExterior,
-    heroBackdrop: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=2000&q=80',
+    image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556515/invicto_1_lmc8j2.jpg',
+    heroImage: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556515/invicto_1_lmc8j2.jpg',
     seatCapacity: 7,
     luggageCapacity: 5,
     fuelType: 'Petrol / Strong Hybrid',
@@ -344,7 +322,7 @@ export const vehicles: Vehicle[] = [
     destinations: [
       { name: 'Munnar', distance: '125 km', duration: '3.5 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_img_nezzuf.jpg', slug: 'munnar' },
       { name: 'Alleppey', distance: '85 km', duration: '2.2 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg', slug: 'alleppey' },
-      { name: 'Thekkady', distance: '145 km', duration: '4 hrs', image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80', slug: 'thekkady' }
+      { name: 'Thekkady', distance: '145 km', duration: '4 hrs', image: '/images/thekkady-periyar-lake.jpg', slug: 'thekkady' }
     ],
     highlights: [
       'Strong Hybrid Silent Drive',
@@ -368,12 +346,6 @@ export const vehicles: Vehicle[] = [
       { name: 'Captain Reclining Chairs', icon: 'corner-down-right' },
       { name: 'Ambient Reading Lights', icon: 'sun' }
     ],
-    gallery: [
-      { url: invictoExterior, alt: 'Maruti Invicto Bold SUV-MPV Exterior', caption: 'Exterior View', category: 'Exterior' },
-      { url: invictoSeats, alt: 'Maruti Invicto Luxury Captain Rear Seats', caption: 'Luxury Captain Seating', category: 'Interior' },
-      { url: invictoDashboard, alt: 'Maruti Invicto Cockpit and Touchscreen Dashboard', caption: 'Smart Console & Dashboard', category: 'Dashboard' },
-      { url: invictoBoot, alt: 'Maruti Invicto Large Cargo Boot Space', caption: 'Expansive Boot Space', category: 'Luggage Space' }
-    ],
     faqs: [
       { question: 'What makes the Invicto a premium option?', answer: 'The Invicto is built on a flagship premium MPV platform with strong hybrid technology, whisper-quiet cabin acoustics, expansive legroom, and captain chair comfort.' },
       { question: 'Is the vehicle automatic?', answer: 'Yes, all our Invicto models feature e-CVT automatic transmission for buttery-smooth acceleration without gear shifts.' }
@@ -396,7 +368,6 @@ export const vehicles: Vehicle[] = [
     category: 'Sedan',
     image: cityExterior,
     heroImage: cityExterior,
-    heroBackdrop: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=2000&q=80',
     seatCapacity: 5,
     luggageCapacity: 3,
     fuelType: 'Petrol',
@@ -429,7 +400,7 @@ export const vehicles: Vehicle[] = [
       }
     },
     destinations: [
-      { name: 'Kochi City', distance: '35 km', duration: '1 hr', image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80', slug: 'kochi-port-city-with-heritage' },
+      { name: 'Kochi City', distance: '35 km', duration: '1 hr', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556507/fort_kochi_eclsmg.webp', slug: 'kochi-port-city-with-heritage' },
       { name: 'Munnar', distance: '125 km', duration: '3.5 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_img_nezzuf.jpg', slug: 'munnar' },
       { name: 'Alleppey', distance: '85 km', duration: '2.2 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg', slug: 'alleppey' }
     ],
@@ -479,11 +450,10 @@ export const vehicles: Vehicle[] = [
   {
     id: '106',
     slug: 'urbania',
-    name: 'Urbania',
+    name: 'Force Urbania',
     category: 'Van',
-    image: urbaniaExterior,
-    heroImage: urbaniaExterior,
-    heroBackdrop: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=2000&q=80',
+    image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556524/urbania_pkb7nj.jpg',
+    heroImage: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556524/urbania_pkb7nj.jpg',
     seatCapacity: 17,
     luggageCapacity: 10,
     fuelType: 'Diesel (BS6)',
@@ -517,7 +487,7 @@ export const vehicles: Vehicle[] = [
     },
     destinations: [
       { name: 'Munnar', distance: '125 km', duration: '4 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_img_nezzuf.jpg', slug: 'munnar' },
-      { name: 'Thekkady', distance: '145 km', duration: '4.5 hrs', image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80', slug: 'thekkady' },
+      { name: 'Thekkady', distance: '145 km', duration: '4.5 hrs', image: '/images/thekkady-periyar-lake.jpg', slug: 'thekkady' },
       { name: 'Alleppey', distance: '85 km', duration: '2.5 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg', slug: 'alleppey' }
     ],
     highlights: [
@@ -541,12 +511,6 @@ export const vehicles: Vehicle[] = [
       { name: 'Hi-Fi Audio & Mic', icon: 'music' },
       { name: 'Bottle Holders & Magazine Nets', icon: 'coffee' },
       { name: 'Panoramic Tinted Windows', icon: 'eye' }
-    ],
-    gallery: [
-      { url: urbaniaExterior, alt: 'Force Urbania Luxury Van Exterior', caption: 'Exterior View', category: 'Exterior' },
-      { url: urbaniaSeats, alt: 'Force Urbania Business Class Recliner Passenger Seats', caption: 'Business Class Recliners', category: 'Interior' },
-      { url: urbaniaDashboard, alt: 'Force Urbania Advanced Driver Cockpit and Console', caption: 'Driver Cockpit & Console', category: 'Dashboard' },
-      { url: urbaniaBoot, alt: 'Force Urbania Dedicated Rear Cargo Luggage Bay', caption: 'Dedicated Luggage Bay', category: 'Luggage Space' }
     ],
     faqs: [
       { question: 'How is the Urbania different from a conventional Tempo Traveller?', answer: 'The Force Urbania is built on a European monocoque architecture with independent front suspension, offering car-like ride smoothness, dramatically lower cabin noise, individual AC vents, and executive recliner seats.' },

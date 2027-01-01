@@ -42,6 +42,7 @@ export interface Destination {
   district: string;
   state?: string;
   image: string;
+  imageAlt?: string;
   heroImage?: string;
   rating: number;
   reviewsCount?: number;

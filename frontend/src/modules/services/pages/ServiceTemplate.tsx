@@ -63,7 +63,7 @@ export async function ServiceTemplate({ slug }: ServiceTemplateProps) {
     <article className="min-h-screen bg-gray-50 pb-20">
       <JsonLd data={[serviceSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]} />
 
-      <ServiceHero title={service.name} image={service.heroImage} />
+      <ServiceHero title={service.name} image={service.heroImage} imageAlt={service.heroImageAlt} />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
         <Breadcrumb
