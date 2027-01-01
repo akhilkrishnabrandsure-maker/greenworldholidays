@@ -9,9 +9,11 @@ interface DestinationPageProps {
   params: Promise<{ slug: string }>;
 }
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
-  const slugs = await destinationRepository.getSlugs();
-  return slugs.map((slug) => ({ slug }));
+  const destinations = await destinationRepository.getAll();
+  return destinations.map(({ slug, canonicalSlug }) => ({ slug: canonicalSlug || slug }));
 }
 
 export async function generateMetadata({ params }: DestinationPageProps): Promise<Metadata> {
@@ -19,11 +21,7 @@ export async function generateMetadata({ params }: DestinationPageProps): Promis
   const destination = await destinationRepository.getBySlug(slug);
 
   if (!destination) {
-    return constructMetadata({
-      title: 'Destination Not Found',
-      description: 'The requested destination could not be found.',
-      noIndex: true,
-    });
+    notFound();
   }
 
   const canonicalUrl = destination.canonicalSlug
@@ -31,7 +29,7 @@ export async function generateMetadata({ params }: DestinationPageProps): Promis
     : ROUTES.destinationDetail(destination.slug);
 
   return constructMetadata({
-    title: destination.seo?.title || `${destination.name} Travel Packages | Green World Holidays`,
+    title: destination.seo?.title || `${destination.name} Travel Guide`,
     description: destination.seo?.description || destination.description,
     image: destination.heroImage || destination.image,
     url: canonicalUrl,

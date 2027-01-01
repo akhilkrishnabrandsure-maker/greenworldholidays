@@ -69,8 +69,8 @@ export function PackagesLandingHero() {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <AppImage
-          src="https://images.unsplash.com/photo-1593693397690-362cb96667a0?auto=format&fit=crop&w=1920&q=80"
-          alt="Munnar Tea Plantations"
+          src="/images/kerala-backwaters.jpg"
+          alt="Illustration of a houseboat on the Alleppey backwaters"
           fill
           priority
           className="object-cover"
@@ -100,7 +100,7 @@ export function PackagesLandingHero() {
           </h1>
 
           <p className="text-lg md:text-xl text-gray-200 font-sans leading-relaxed font-light drop-shadow-sm">
-            Discover the soul of God&apos;s Own Country with our meticulously crafted itineraries. From misty highland retreats to serene backwater voyages, experience Kerala in unparalleled luxury.
+            Compare family trips, honeymoon itineraries and group tours. Ask for a custom route through Munnar, Thekkady and the Alleppey backwaters, with a car and driver from Kochi.
           </p>
         </div>
 

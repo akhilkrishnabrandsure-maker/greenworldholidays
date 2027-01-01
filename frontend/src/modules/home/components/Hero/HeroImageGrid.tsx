@@ -4,19 +4,19 @@ import { AppImage } from '@/shared/components/display/AppImage';
 const HERO_IMAGES = [
   {
     src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1755231050/kathakali_img_ulaa3h.jpg',
-    alt: 'Kerala Kathakali dance tour by Green World Holidays'
+    alt: 'Kathakali performer in traditional costume'
   },
   {
     src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556505/athirapally_falls_ax0zbh.jpg',
-    alt: 'Kerala waterfall biggest waterfall tour by Green world holidays'
+    alt: 'Athirappilly Falls in Kerala'
   },
   {
-    src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg',
-    alt: 'Kerala lighthouse tour by Green world holidays'
+    src: '/images/kerala-backwaters.jpg',
+    alt: 'Illustration of a houseboat on the Alleppey backwaters'
   },
   {
-    src: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_img_nezzuf.jpg',
-    alt: 'Kerala hills tour by Green world Holidays'
+    src: '/images/munnar-tea-hills.jpg',
+    alt: 'Illustration of tea gardens in the Munnar hills'
   }
 ];
 

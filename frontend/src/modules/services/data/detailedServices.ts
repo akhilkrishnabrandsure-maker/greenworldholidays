@@ -4,10 +4,10 @@ export const detailedServices: Service[] = [
   {
     id: '1',
     slug: 'airport-pickup-drop',
-    name: 'Airport Pickup & Drop',
+    name: 'Kochi Airport Taxi & Transfers',
     category: 'Transportation',
-    heroImage: 'https://images.unsplash.com/photo-1542296332-2e4473faf563?q=80&w=2070&auto=format&fit=crop',
-    shortDescription: 'Reliable and comfortable airport transfers across Kerala. Start and end your journey without stress.',
+    heroImage: '/images/kochi-airport-transfer.jpg',
+    shortDescription: 'Book a Kochi airport taxi for a hotel transfer, a ride to Munnar or a drop-off at Cochin International Airport. Choose a car based on passengers and luggage.',
     overview: 'Our Airport Pickup and Drop service is designed to give you a seamless transition between the airport and your destination in Kerala. Whether you are arriving at Cochin International Airport, Trivandrum International Airport, or Calicut International Airport, our professional chauffeurs will be there to greet you, assist with your luggage, and drive you comfortably to your hotel or home.',
     highlights: [
       'Punctual and reliable service',

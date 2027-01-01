@@ -13,8 +13,8 @@ export const destinations: Destination[] = [
     name: 'Munnar Hill Station',
     district: 'Idukki',
     state: 'Kerala',
-    image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_new_myszfp.jpg',
-    heroImage: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_new_myszfp.jpg',
+    image: '/images/munnar-tea-hills.jpg',
+    heroImage: '/images/munnar-tea-hills.jpg',
     rating: 4.9,
     reviewsCount: 128,
     description:
@@ -133,7 +133,7 @@ export const destinations: Destination[] = [
       }
     ],
     seo: {
-      title: 'Munnar Travel Packages & Hill Station Guide | Green World Holidays',
+      title: 'Munnar Tour Packages & Tea Hill Travel Guide',
       description: 'Plan your trip to Munnar Hill Station with Green World Holidays. Explore tea plantations, Eravikulam, Mattupetty Dam, and book custom tour packages.',
       keywords: ['Munnar hill station', 'Munnar tour packages', 'Tea gardens Kerala', 'Eravikulam National Park']
     },
@@ -143,7 +143,7 @@ export const destinations: Destination[] = [
   {
     id: 2,
     slug: 'alappuzha-backwaters-houseboat',
-    name: 'Alappuzha-Backwaters &Houseboat',
+    name: 'Alleppey Houseboats & Alappuzha Backwaters',
     district: 'Alappuzha',
     state: 'Kerala',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg',
@@ -229,7 +229,7 @@ export const destinations: Destination[] = [
   {
     id: 9,
     slug: 'wayanad-green-paradise',
-    name: 'Wayanad - Green Paradise',
+    name: 'Wayanad Tourist Places',
     district: 'Wayanad',
     state: 'Kerala',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556526/wayanad_emrkgd.jpg',

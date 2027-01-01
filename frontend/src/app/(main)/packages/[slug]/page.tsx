@@ -10,21 +10,21 @@ interface PageProps {
   }>;
 }
 
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const resolvedParams = await params;
   const tourPackage = await packageRepository.getPackageBySlug(resolvedParams.slug);
 
   if (!tourPackage) {
-    return constructMetadata({
-      title: 'Package Not Found | Green World Holidays',
-      description: 'The requested tour package could not be found.',
-      noIndex: true,
-    });
+    notFound();
   }
 
   return constructMetadata({
-    title: `${tourPackage.name} | Green World Holidays`,
-    description: tourPackage.shortDescription,
+    title: tourPackage.seo?.title || (tourPackage.slug === 'kerala-tour-packages'
+      ? 'Kerala Family Tour Packages & Private Trips'
+      : tourPackage.name + ' in Kerala'),
+    description: tourPackage.seo?.description || tourPackage.shortDescription,
     image: tourPackage.heroImage,
     url: `/packages/${tourPackage.slug}`,
   });

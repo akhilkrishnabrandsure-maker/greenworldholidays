@@ -13,3 +13,12 @@ export const ROUTES = {
   serviceDetail: (slug: string) => `/services/${slug}`,
   packageDetail: (slug: string) => `/packages/${slug}`,
 };
+
+export const VEHICLE_ALIASES: Record<string, string> = {
+  innova: 'toyota-innova-crysta',
+  crysta: 'toyota-innova-crysta',
+  ertiga: 'maruti-ertiga',
+  dzire: 'maruti-dzire',
+  'tempo-traveller': 'force-traveller',
+  '35-seater-bus': 'bharath-benz-glider-34',
+};

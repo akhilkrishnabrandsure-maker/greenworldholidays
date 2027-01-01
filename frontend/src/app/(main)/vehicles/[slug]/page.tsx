@@ -11,21 +11,19 @@ interface VehiclePageProps {
   }>;
 }
 
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }: VehiclePageProps): Promise<Metadata> {
   const { slug } = await params;
   const normalizedSlug = vehicleRepository.normalizeSlug(slug);
   const vehicle = await vehicleRepository.getVehicleBySlug(normalizedSlug);
 
   if (!vehicle) {
-    return constructMetadata({
-      title: 'Vehicle Not Found | Green World Holidays',
-      description: 'The requested vehicle could not be found.',
-      noIndex: true,
-    });
+    notFound();
   }
 
   return constructMetadata({
-    title: vehicle.seo?.title || `${vehicle.name} Rental in Kerala | Green World Holidays`,
+    title: vehicle.seo?.title || `${vehicle.name} Rental in Kochi`,
     description: vehicle.seo?.description || `Rent ${vehicle.name} for your Kerala tour. ${vehicle.shortDescription}`,
     image: vehicle.heroImage || vehicle.image,
     url: `/vehicles/${normalizedSlug}`,

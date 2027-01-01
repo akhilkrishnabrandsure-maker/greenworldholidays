@@ -1,7 +1,12 @@
 import { Metadata } from 'next';
 import { StaticImageData } from 'next/image';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.greenworldholidays.com';
+export const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.greenworldholidays.in').origin;
+const defaultImage = '/images/kerala-backwaters.jpg';
+
+export function siteLink(path: string) {
+  return new URL(path, siteUrl).href;
+}
 
 interface SEOProps {
   title: string;
@@ -18,37 +23,28 @@ export function constructMetadata({
   url, 
   noIndex = false 
 }: SEOProps): Metadata {
-  const rawImageUrl = typeof image === 'string' ? image : (image?.src || `${siteUrl}/og-image.jpg`);
-  const imageUrl = rawImageUrl.startsWith('http')
-    ? rawImageUrl
-    : `${siteUrl}${rawImageUrl.startsWith('/') ? '' : '/'}${rawImageUrl}`;
+  const socialTitle = title + ' | Green World Holidays';
+  const imageUrl = siteLink(typeof image === 'string' ? image : image?.src || defaultImage);
+  const canonical = siteLink(url || '/');
 
   return {
     title,
     description,
     openGraph: {
-      title,
+      title: socialTitle,
       description,
-      url: url ? `${siteUrl}${url}` : siteUrl,
-      images: [
-        {
-          url: imageUrl,
-          width: 1200,
-          height: 630,
-        },
-      ],
+      url: canonical,
+      images: [{ url: imageUrl }],
       siteName: 'Green World Holidays',
       type: 'website',
     },
     twitter: {
       card: 'summary_large_image',
-      title,
+      title: socialTitle,
       description,
       images: [imageUrl],
     },
-    alternates: {
-      canonical: url ? `${siteUrl}${url}` : siteUrl,
-    },
+    alternates: noIndex ? undefined : { canonical },
     robots: {
       index: !noIndex,
       follow: !noIndex,
@@ -69,10 +65,13 @@ export function generateLocalBusinessSchema() {
     "@type": "TravelAgency",
     "name": "Green World Holidays",
     "url": siteUrl,
-    "logo": `${siteUrl}/logo.png`,
-    "description": "Premium travel packages, vehicle rentals, and destination management in Kerala.",
+    "@id": siteLink("/#travel-agency"),
+    "description": "Kerala tour packages and chauffeur-driven car rentals from Kochi.",
+    "telephone": "+91 8075438808",
+    "email": "greenworldholidays@gmail.com",
     "address": {
       "@type": "PostalAddress",
+      "addressLocality": "Kochi",
       "addressRegion": "Kerala",
       "addressCountry": "IN"
     }
@@ -85,7 +84,7 @@ interface DestinationSchemaInput {
   image: string;
   district: string;
   slug: string;
-  rating: number;
+  canonicalSlug?: string;
 }
 
 export function generateDestinationSchema(destination: DestinationSchemaInput) {
@@ -94,17 +93,12 @@ export function generateDestinationSchema(destination: DestinationSchemaInput) {
     "@type": "TouristDestination",
     "name": destination.name,
     "description": destination.description,
-    "image": destination.image,
-    "url": `${siteUrl}/destinations/${destination.slug}`,
+    "image": siteLink(destination.image),
+    "url": `${siteUrl}/destinations/${destination.canonicalSlug || destination.slug}`,
     "address": {
       "@type": "PostalAddress",
       "addressRegion": destination.district,
       "addressCountry": "IN",
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": destination.rating,
-      "bestRating": 5,
     },
   };
 }
@@ -125,6 +119,7 @@ export function generateBreadcrumbSchema(items: { name: string; url: string }[])
 interface DestinationListItemInput {
   name: string;
   slug: string;
+  canonicalSlug?: string;
   description: string;
   image: string;
 }
@@ -141,8 +136,8 @@ export function generateDestinationListSchema(destinations: DestinationListItemI
         "@type": "TouristDestination",
         "name": destination.name,
         "description": destination.description,
-        "image": destination.image,
-        "url": `${siteUrl}/destinations/${destination.slug}`,
+        "image": siteLink(destination.image),
+        "url": `${siteUrl}/destinations/${destination.canonicalSlug || destination.slug}`,
       },
     })),
   };
@@ -160,7 +155,7 @@ export function generateVehicleSchema(vehicle: VehicleSchemaInput) {
   const rawImage = typeof vehicle.image === 'string' ? vehicle.image : vehicle.image?.src;
   const image = rawImage
     ? (rawImage.startsWith('http') ? rawImage : `${siteUrl}${rawImage.startsWith('/') ? '' : '/'}${rawImage}`)
-    : `${siteUrl}/og-image.jpg`;
+    : siteLink(defaultImage);
 
   return {
     "@context": "https://schema.org",
@@ -172,8 +167,8 @@ export function generateVehicleSchema(vehicle: VehicleSchemaInput) {
     "url": `${siteUrl}/vehicles/${vehicle.slug}`,
     "provider": {
       "@type": "TravelAgency",
-      "name": "Green World Holidays",
-      "image": `${siteUrl}/logo.png`
+      "@id": siteLink("/#travel-agency"),
+      "name": "Green World Holidays"
     }
   };
 }
@@ -187,7 +182,7 @@ export function generateVehicleListSchema(vehicles: VehicleSchemaInput[]) {
       const rawImage = typeof vehicle.image === 'string' ? vehicle.image : vehicle.image?.src;
       const image = rawImage
         ? (rawImage.startsWith('http') ? rawImage : `${siteUrl}${rawImage.startsWith('/') ? '' : '/'}${rawImage}`)
-        : `${siteUrl}/og-image.jpg`;
+        : siteLink(defaultImage);
 
       return {
         "@type": "ListItem",
@@ -219,12 +214,12 @@ export function generateServiceSchema(service: ServiceSchemaInput) {
     "serviceType": service.category,
     "name": service.name,
     "description": service.description,
-    "image": service.image,
+    "image": siteLink(service.image),
     "url": `${siteUrl}/services/${service.slug}`,
     "provider": {
       "@type": "TravelAgency",
-      "name": "Green World Holidays",
-      "image": `${siteUrl}/logo.png`
+      "@id": siteLink("/#travel-agency"),
+      "name": "Green World Holidays"
     }
   };
 }
@@ -258,12 +253,12 @@ export function generatePackageSchema(tourPackage: PackageSchemaInput) {
     "@type": "TouristTrip",
     "name": tourPackage.name,
     "description": tourPackage.description,
-    "image": tourPackage.image,
+    "image": siteLink(tourPackage.image),
     "url": `${siteUrl}/packages/${tourPackage.slug}`,
     "provider": {
       "@type": "TravelAgency",
-      "name": "Green World Holidays",
-      "image": `${siteUrl}/logo.png`
+      "@id": siteLink("/#travel-agency"),
+      "name": "Green World Holidays"
     },
     "touristType": tourPackage.touristType || ["Sightseeing", "Nature"]
   };

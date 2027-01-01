@@ -4,11 +4,11 @@ export const mockPackages: TourPackage[] = [
   {
     id: 'pkg-001',
     slug: 'kerala-tour-packages',
-    name: 'Kerala Tour Packages',
+    name: 'Kerala Family Tour Packages',
     category: 'Kerala Tour Packages',
     duration: '6 Days / 5 Nights',
-    heroImage: 'https://images.unsplash.com/photo-1593693397690-362cb96667a0?auto=format&fit=crop&w=1920&q=80',
-    shortDescription: 'A perfect 6 days vacation covering the best of Kerala: hills, wildlife, backwaters, and beaches.',
+    heroImage: '/images/kerala-backwaters.jpg',
+    shortDescription: 'Plan a six-day Kerala family tour through Munnar, Thekkady, the Alleppey backwaters and Marari Beach, with private transport and a houseboat cruise.',
     overview: 'Create beautiful memories on this 6-day Kerala tour. This itinerary is carefully crafted to offer a relaxed pace suitable for all age groups. From the cool climate of Munnar to the elephant rides in Thekkady, the houseboat cruise in Alleppey, and relaxing at Marari beach.',
     highlights: [
       'Premium hotels with swimming pools',

@@ -36,7 +36,7 @@ export function VehicleFilterList({ initialVehicles, limit, hideViewAll = false,
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="text-center mb-12 md:mb-16">
         <TitleTag className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 md:mb-6">
-          Our Vehicle Fleet
+          {isMainPage ? "Kochi Car Rental with Driver" : "Our Vehicle Fleet"}
         </TitleTag>
         <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8 md:mb-12">
           Choose from our diverse range of well-maintained vehicles for your perfect journey
@@ -139,7 +139,7 @@ export function VehicleFilterList({ initialVehicles, limit, hideViewAll = false,
       <div className="bg-gradient-to-r from-emerald-600 to-emerald-700 rounded-2xl md:rounded-3xl p-6 md:p-12 text-center text-white">
         <h3 className="text-2xl md:text-3xl font-bold mb-3 md:mb-4">Need a Custom Solution?</h3>
         <p className="text-lg md:text-xl mb-6 md:mb-8 opacity-90 max-w-2xl mx-auto">
-          Can't find the perfect vehicle? Our fleet manager will help you find the ideal solution for your specific needs.
+          Can&apos;t find the perfect vehicle? Our fleet manager will help you find the ideal solution for your specific needs.
         </p>
         <a
           href={`https://wa.me/918075438808?text=${encodeURIComponent("Hi! I need a custom vehicle solution. Could you please help me with my requirements?")}`}

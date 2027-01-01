@@ -11,7 +11,7 @@ interface DestinationCardProps {
 export function DestinationCard({ destination, showLearnMore = true }: DestinationCardProps) {
   return (
     <PremiumCard
-      href={ROUTES.destinationDetail(destination.slug)}
+      href={ROUTES.destinationDetail(destination.canonicalSlug || destination.slug)}
       image={destination.image}
       title={destination.name}
       subtitle={destination.district}

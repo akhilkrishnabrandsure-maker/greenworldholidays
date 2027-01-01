@@ -10,20 +10,18 @@ interface PageProps {
   }>;
 }
 
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const resolvedParams = await params;
   const service = await serviceRepository.getServiceBySlug(resolvedParams.slug);
 
   if (!service) {
-    return constructMetadata({
-      title: 'Service Not Found | Green World Holidays',
-      description: 'The requested service could not be found.',
-      noIndex: true,
-    });
+    notFound();
   }
 
   return constructMetadata({
-    title: `${service.name} in Kerala | Green World Holidays`,
+    title: service.slug === 'airport-pickup-drop' ? service.name : service.name + ' in Kochi',
     description: service.shortDescription,
     image: service.heroImage,
     url: `/services/${service.slug}`,

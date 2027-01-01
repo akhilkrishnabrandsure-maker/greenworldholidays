@@ -79,7 +79,7 @@ export const vehicles: Vehicle[] = [
     destinations: [
       { name: 'Munnar', distance: '125 km', duration: '3.5 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_img_nezzuf.jpg', slug: 'munnar' },
       { name: 'Alleppey', distance: '85 km', duration: '2.2 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg', slug: 'alleppey' },
-      { name: 'Wayanad', distance: '260 km', duration: '7 hrs', image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80', slug: 'thekkady' }
+      { name: 'Wayanad', distance: '260 km', duration: '7 hrs', image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80', slug: 'wayanad-green-paradise' }
     ],
     highlights: [
       '7 Passenger Seating',
@@ -120,7 +120,7 @@ export const vehicles: Vehicle[] = [
     pricing: { rate: '₹2,200', period: 'per day' },
     rating: 4.7,
     seo: {
-      title: 'Rent Maruti Ertiga in Kerala | 7 Seater MPV Hire - Green World Holidays',
+      title: 'Maruti Ertiga Rental in Kochi',
       description: 'Book Maruti Ertiga 7-seater car rental in Kerala with professional driver. Ideal for budget family holidays, Cochin airport transfers, and hill station tours.',
       keywords: ['Maruti Ertiga rental Kerala', '7 seater car hire Kochi', 'Ertiga taxi Kerala', 'budget MPV rental']
     }
@@ -210,7 +210,7 @@ export const vehicles: Vehicle[] = [
     pricing: { rate: '₹3,500', period: 'per day' },
     rating: 4.9,
     seo: {
-      title: 'Rent Toyota Innova Crysta in Kerala | Green World Holidays',
+      title: 'Toyota Innova Crysta Rental in Kochi',
       description: 'Book a premium Toyota Innova Crysta for your Kerala tour. Enjoy spacious, air-conditioned comfort with professional drivers for family trips and corporate travel.',
       keywords: ['Toyota Innova Crysta rental Kerala', 'premium MPV hire', 'Kerala tour car', '7 seater taxi Kerala']
     }
@@ -297,7 +297,7 @@ export const vehicles: Vehicle[] = [
     pricing: { rate: '₹2,500', period: 'per day' },
     rating: 4.6,
     seo: {
-      title: 'Rent Toyota Rumion in Kerala | 7 Seater MPV - Green World Holidays',
+      title: 'Toyota Rumion Rental in Kochi',
       description: 'Hire Toyota Rumion 7-seater MPV with driver for your Kerala vacation. Enjoy reliable comfort, spacious luggage space, and airport pickup.',
       keywords: ['Toyota Rumion rental Kerala', '7 seater MPV hire Kochi', 'Toyota taxi Kerala', 'Rumion cab booking']
     }
@@ -384,7 +384,7 @@ export const vehicles: Vehicle[] = [
     pricing: { rate: '₹2,800', period: 'per day' },
     rating: 4.8,
     seo: {
-      title: 'Rent Maruti Invicto in Kerala | Luxury Hybrid MPV - Green World Holidays',
+      title: 'Maruti Invicto Rental in Kochi',
       description: 'Book Maruti Invicto strong hybrid luxury MPV rental in Kerala. Premium captain seating, automatic transmission, and chauffeur service for VIP & family travel.',
       keywords: ['Maruti Invicto rental Kerala', 'luxury MPV hire Kochi', 'Invicto hybrid taxi', 'automatic 7 seater rental Kerala']
     }
@@ -429,7 +429,7 @@ export const vehicles: Vehicle[] = [
       }
     },
     destinations: [
-      { name: 'Kochi City', distance: '35 km', duration: '1 hr', image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80', slug: 'munnar' },
+      { name: 'Kochi City', distance: '35 km', duration: '1 hr', image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=800&q=80', slug: 'kochi-port-city-with-heritage' },
       { name: 'Munnar', distance: '125 km', duration: '3.5 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556519/munnar_img_nezzuf.jpg', slug: 'munnar' },
       { name: 'Alleppey', distance: '85 km', duration: '2.2 hrs', image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556508/houseboat_pvwt7k.jpg', slug: 'alleppey' }
     ],
@@ -471,7 +471,7 @@ export const vehicles: Vehicle[] = [
     pricing: { rate: '₹2,000', period: 'per day' },
     rating: 4.7,
     seo: {
-      title: 'Rent Honda City in Kerala | Executive Sedan Hire - Green World Holidays',
+      title: 'Honda City Rental in Kochi',
       description: 'Book Honda City sedan rental in Kerala with professional chauffeur. Perfect for corporate travel, honeymoon tours, and Cochin airport transfers.',
       keywords: ['Honda City rental Kerala', 'sedan hire Kochi', 'Honda City taxi Kerala', 'executive car rental']
     }
@@ -558,7 +558,7 @@ export const vehicles: Vehicle[] = [
     pricing: { rate: '₹5,000', period: 'per day' },
     rating: 4.8,
     seo: {
-      title: 'Rent Force Urbania in Kerala | Luxury 17 Seater Van - Green World Holidays',
+      title: 'Force Urbania Rental in Kochi',
       description: 'Hire Force Urbania 17-seater luxury van in Kerala with driver. Perfect for family group tours, destination weddings, and corporate outings.',
       keywords: ['Force Urbania rental Kerala', '17 seater luxury van hire Kochi', 'Urbania van Kerala', 'luxury group tempo traveller']
     }
@@ -566,7 +566,7 @@ export const vehicles: Vehicle[] = [
   {
     id: '107',
     slug: 'force-traveller',
-    name: 'Force Traveller',
+    name: 'Force Tempo Traveller',
     category: 'Van',
     image: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556506/1-force-tempo-traveller-3050-1-1741842933_ogk4tm.webp',
     heroImage: 'https://res.cloudinary.com/dyup8ivlh/image/upload/v1754556506/1-force-tempo-traveller-3050-1-1741842933_ogk4tm.webp',

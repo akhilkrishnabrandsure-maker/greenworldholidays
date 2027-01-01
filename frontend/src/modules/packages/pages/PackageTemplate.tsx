@@ -1,5 +1,5 @@
 import React from 'react';
-import Script from 'next/script';
+import { JsonLd } from '@/shared/components/seo/JsonLd';
 import { notFound } from 'next/navigation';
 import { packageRepository } from '../repository/package.repository';
 import { destinationRepository } from '@/modules/destinations/repository/destination.repository';
@@ -68,23 +68,7 @@ export async function PackageTemplate({ slug }: PackageTemplateProps) {
 
   return (
     <article className="min-h-screen bg-gray-50 pb-20">
-      <Script
-        id="package-schema"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(packageSchema) }}
-      />
-      <Script
-        id="breadcrumb-schema"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
-      {faqSchema && (
-        <Script
-          id="faq-schema"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-        />
-      )}
+      <JsonLd data={[packageSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]} />
 
       <PackageHero title={tourPackage.name} image={tourPackage.heroImage} />
 

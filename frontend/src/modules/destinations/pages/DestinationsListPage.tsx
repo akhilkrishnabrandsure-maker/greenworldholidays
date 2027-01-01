@@ -23,10 +23,9 @@ export default async function DestinationsListPage() {
     <section className="py-20 bg-gradient-to-b from-emerald-50 via-emerald-100 to-emerald-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Popular Destinations</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Kerala Tourist Places & South India Destinations</h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Discover the world&apos;s most spectacular natural wonders and create memories that last a
-            lifetime.
+            Explore Munnar&apos;s tea hills, the Alleppey backwaters, Fort Kochi and other stops for a Kerala or South India trip.
           </p>
         </div>
 

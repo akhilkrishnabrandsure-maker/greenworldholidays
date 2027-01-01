@@ -1,5 +1,5 @@
 import React from 'react';
-import Script from 'next/script';
+import { JsonLd } from '@/shared/components/seo/JsonLd';
 import { notFound } from 'next/navigation';
 import { serviceRepository } from '../repository/service.repository';
 import { vehicleRepository } from '@/modules/vehicles/repository/vehicle.repository';
@@ -51,7 +51,7 @@ export async function ServiceTemplate({ slug }: ServiceTemplateProps) {
 
   const breadcrumbSchema = generateBreadcrumbSchema([
     { name: 'Home', url: '/' },
-    { name: 'Services', url: '/#services' },
+    { name: 'Services', url: '/services' },
     { name: service.name, url: `/services/${service.slug}` }
   ]);
 
@@ -61,30 +61,14 @@ export async function ServiceTemplate({ slug }: ServiceTemplateProps) {
 
   return (
     <article className="min-h-screen bg-gray-50 pb-20">
-      <Script
-        id="service-schema"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
-      />
-      <Script
-        id="breadcrumb-schema"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
-      {faqSchema && (
-        <Script
-          id="faq-schema"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-        />
-      )}
+      <JsonLd data={[serviceSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]} />
 
       <ServiceHero title={service.name} image={service.heroImage} />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
         <Breadcrumb
           items={[
-            { label: 'Services', href: '/#services' },
+            { label: 'Services', href: '/services' },
             { label: service.name, href: '#' }
           ]}
         />

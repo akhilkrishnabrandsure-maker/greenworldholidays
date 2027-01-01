@@ -1,3 +1,4 @@
+import { VEHICLE_ALIASES } from '../../../constants/routes';
 import { vehicles } from '../data/vehicles';
 import { Vehicle } from '../types/vehicle.types';
 
@@ -12,15 +13,8 @@ export const vehicleRepository = {
   },
 
   normalizeSlug: (slug: string): string => {
-    const slugMap: Record<string, string> = {
-      'innova': 'toyota-innova-crysta',
-      'crysta': 'toyota-innova-crysta',
-      'ertiga': 'maruti-ertiga',
-      'dzire': 'maruti-dzire',
-      'tempo-traveller': 'force-traveller',
-      '35-seater-bus': 'bharath-benz-glider-34',
-    };
-    return slugMap[slug.toLowerCase()] || slug.toLowerCase();
+    const normalized = slug.toLowerCase();
+    return Object.hasOwn(VEHICLE_ALIASES, normalized) ? VEHICLE_ALIASES[normalized] : normalized;
   },
 
   getPopularVehicles: async (): Promise<Vehicle[]> => {

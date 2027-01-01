@@ -1,5 +1,6 @@
 import React from 'react';
-import { Metadata } from 'next';
+import { constructMetadata, generateBreadcrumbSchema } from '@/lib/seo';
+import { JsonLd } from '@/shared/components/seo/JsonLd';
 import { PackagesLandingHero } from '@/modules/packages/components/landing/PackagesLandingHero';
 import { WhyGreenWorld } from '@/modules/packages/components/landing/WhyGreenWorld';
 import { FeaturedPackages } from '@/modules/packages/components/landing/FeaturedPackages';
@@ -11,17 +12,15 @@ import { Testimonials } from '@/modules/home/components/Testimonials';
 import { PackagesLandingFAQ } from '@/modules/packages/components/landing/PackagesLandingFAQ';
 import { PackagesCTA } from '@/modules/packages/components/landing/PackagesCTA';
 
-export const metadata: Metadata = {
-  title: 'Premium Kerala Tour Packages | Green World Holidays',
-  description: 'Discover handpicked luxury journeys through Kerala with premium transportation, curated stays, authentic experiences, and personalized itineraries.',
-  alternates: {
-    canonical: 'https://greenworldholidays.in/packages',
-  }
-};
+export const metadata = constructMetadata({
+  title: 'Kerala Tour Packages for Families, Couples & Groups',
+  description: 'Compare Kerala tour packages for families, couples and groups. Plan Munnar sightseeing, Alleppey houseboats and transport from Kochi with a custom quote.',
+  url: '/packages',
+});
 
 export default function PackagesLandingPage() {
   return (
-    <main className="flex min-h-screen flex-col w-full overflow-hidden bg-cream">
+    <div className="flex min-h-screen flex-col w-full overflow-hidden bg-cream">
       <PackagesLandingHero />
       <WhyGreenWorld />
       <FeaturedPackages />
@@ -36,47 +35,10 @@ export default function PackagesLandingPage() {
       <PackagesLandingFAQ />
       <PackagesCTA />
       
-      {/* JSON-LD Schema for Tour Packages */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify([
-            {
-              "@context": "https://schema.org",
-              "@type": "CollectionPage",
-              "name": "Premium Kerala Tour Packages",
-              "description": "Discover handpicked luxury journeys through Kerala with premium transportation, curated stays, and personalized itineraries.",
-              "url": "https://greenworldholidays.in/packages",
-              "publisher": {
-                "@type": "Organization",
-                "name": "Green World Holidays",
-                "logo": {
-                  "@type": "ImageObject",
-                  "url": "https://greenworldholidays.in/logo.png"
-                }
-              }
-            },
-            {
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              "itemListElement": [
-                {
-                  "@type": "ListItem",
-                  "position": 1,
-                  "name": "Home",
-                  "item": "https://greenworldholidays.in/"
-                },
-                {
-                  "@type": "ListItem",
-                  "position": 2,
-                  "name": "Tour Packages",
-                  "item": "https://greenworldholidays.in/packages"
-                }
-              ]
-            }
-          ])
-        }}
-      />
-    </main>
+      <JsonLd data={generateBreadcrumbSchema([
+        { name: 'Home', url: '/' },
+        { name: 'Tour Packages', url: '/packages' },
+      ])} />
+    </div>
   );
 }

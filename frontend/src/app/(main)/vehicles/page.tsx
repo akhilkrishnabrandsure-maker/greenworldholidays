@@ -4,9 +4,8 @@ import { constructMetadata } from '@/lib/seo';
 import { ROUTES } from '@/constants/routes';
 
 export const metadata: Metadata = constructMetadata({
-  title: 'Premium Vehicle Rental in Kerala & South India',
-  description:
-    'Explore our premium fleet of vehicles including MPVs, Sedans, Vans, and Buses for comfortable travel across Kerala and South India.',
+  title: 'Kochi Car Rental with Driver',
+  description: 'Compare chauffeur-driven car rentals in Kochi, from Innova Crysta and Ertiga to Tempo Traveller, Urbania and coaches for Kerala trips.',
   url: ROUTES.VEHICLES,
 });
 
